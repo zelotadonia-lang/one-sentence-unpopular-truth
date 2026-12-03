@@ -5,6 +5,9 @@ Writes exactly one sentence to entry.txt inside the output directory.
 Deterministic: the same bytes on every run, no trailing newline, no
 timestamps, no randomness.
 
+Gate (RULES.txt): entry.txt must be UTF-8 text of 1-200 characters,
+not only whitespace.
+
 Usage:
     python3 main.py [output_dir]     # default: /output (sandbox)
 """
